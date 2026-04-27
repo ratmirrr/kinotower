@@ -23,6 +23,13 @@
           </div>
         </div>
       </div>
+        <div class="d-flex justify-content-center gap-2 mt-4">
+        <button v-for="p in 5" :key="p" 
+        class="btn btn-dark justify-content-center" 
+        style="width: 40px; height: 40px; border-radius: 10px;">
+        {{ p }}
+      </button>
+    </div>
     </div>
   </div>
 </template>
